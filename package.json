@@ -22,9 +22,9 @@
   "description": "MCP server for Yamaha RTX router command reference",
   "packageManager": "pnpm@10.33.2",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.31.0",
+    "@modelcontextprotocol/sdk": "1.32.0",
     "cheerio": "1.2.0",
-    "zod": "4.3.6"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
